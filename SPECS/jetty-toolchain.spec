@@ -1,6 +1,6 @@
 Name:           jetty-toolchain
 Version:        1.4
-Release:        8%{?dist}
+Release:        9%{?dist}
 Summary:        Jetty Toolchain main POM file
 
 License:        ASL 2.0 or EPL
@@ -34,6 +34,9 @@ pushd %{name}
 
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.4-9
+- Mass rebuild 2013-12-27
+
 * Tue Jul 30 2013 Michal Srb <msrb@redhat.com> - 1.4-8
 - Build with XMvn
 - Drop group tag
